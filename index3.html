@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RunMan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"> 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Castoro+Titling&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Castoro+Titling&family=Cinzel:wght@400..900&family=Dancing+Script&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<style>
+    .castoro-titling-regular {
+  font-family: "Castoro Titling", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+h1{
+    font-family: 'Static',serif;
+}
+h4{
+    font-family: 'Castoro Titling',sans-serif;
+}
+P{
+    font-family: 'Google Snas Flex',serif;
+}
+.navbar{
+        position: sticky;
+        top: 0px;
+        z-index: 999;
+    }
+    @media(max-width:768px){
+        .navbar{
+            position: relative;
+        }
+    }
+#siva{
+    margin-left: 10%;
+}
+    #siva a{
+        color:  rgb(29, 31, 33);
+        font-weight: bold;
+        padding: 20px;
+    }
+    #siva a:hover{
+        color: black;
+        transform: scale(1.3);
+        
+    }
+    #siva select{
+        color: rgb(29, 31, 33);
+        border-radius: 10px;
+        font-weight: bold;
+        background-color: rgb(178, 178, 197);
+        border:  rgb(178, 178, 197);;
+        padding: 20px;
+    }
+    #siva select:hover{
+        transform: scale(1.2);
+        color: black;
+    }
+
+.footer .foot{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        text-align: center;
+        background-color: rgb(214, 214, 214);
+        padding: 20px;
+        color: black;
+    }
+    .footer p{
+        font-size: 20px;
+        font-weight: 500;
+    }
+    .footer p:hover{
+        cursor: pointer;
+        transform: scale(1.2);
+    }
+    .login{
+        border:2px ridge rgb(215, 215, 164);
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 0 20px beige;
+        margin: 20px;
+        background-color: rgb(103, 206, 103);
+    }
+    .login input{
+        border-radius: 8px;
+        border: 1px solid;
+        padding: 10px;
+        margin-bottom: 20px;
+    }
+    .login button:hover{
+        transform: scale(0.97);
+    }
+    @media(max-width:768px){
+        .login{
+           padding: 10px;
+        }
+
+    }
+    .row{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        padding: 20px;
+    }
+    .card{
+        padding: 10px;
+        margin-top: 3%;
+        margin-bottom: 4%;
+        overflow: hidden;
+        background-color: rgb(221, 221, 248);
+        border-radius: 10px;
+        transition: transform 0.6s ease;
+    }
+    .card img{
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+    .card:hover{
+        transform: scale(0.98);
+        border:1px solid gray ;
+        box-shadow: 0 0 30px gray;
+    }
+    .card img:hover{
+        transform: scale(1.1);
+        
+    }
+     @media(max-width:768px){
+.image img:nth-child(n+4){
+    display: none;
+}
+  } 
+    
+</style>
+</head>
+
+<body>
+
+     <nav class="navbar" style="background-color: white" data-bs-theme="light">
+    
+  <nav class="navbar navbar-expand-lg navbar-light bg">
+  <div class="container-fluid">
+    <img src="shoelogo1.jpg" class="img-fluid" style="width: 80px; height: 90px;">
+    <h1 style="color:black; font-weight: bold;">RUN MAN</h1>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siva" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+</div>
+<div>
+    <div class="navbar1" id="siva">
+      <div class="navbar-nav">
+        <a class="nav-link" href="index.html">HOME</a>
+        <a class="nav-link" href="index2.html">MEN</a>
+        <a class="nav-link" href="index3.html">WOMEN</a>
+        <a class="nav-link" href="index4.html">NEW</a>
+        <a class="nav-link" href="index5.html">CONTACT</a> 
+      </div>
+    </div>
+  </div>
+</nav>
+</nav>
+
+<div class="image" style="text-align: center;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+    <img src="shoelogo3.jpg" class="img-fluid" style="width: 80px; height: 60px;">
+
+</div>
+
+
+
+<div class="container mt-5" style="text-align: center;">
+    <h1 style="text-align: center;font-weight: bold;padding: 10px;color: blue;">WOMENS SHOES</h1>
+    <img src="nikelogo.png" class="img-fluid" style="height: 100px;width: 150px;">
+    <div class="row">
+
+        <div class="card" style="width: 22rem;">
+  <img src="ng1.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       
+        <div class="card" style="width: 22rem;">
+  <img src="ng9.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       
+        <div class="card" style="width: 22rem;">
+  <img src="ng3.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       
+        <div class="card" style="width: 22rem;">
+  <img src="ng4.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       
+        <div class="card" style="width: 22rem;">
+  <img src="ng5.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       <div class="card" style="width: 22rem;">
+  <img src="ng6.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       <div class="card" style="width: 22rem;">
+  <img src="ng7.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       <div class="card" style="width: 22rem;">
+  <img src="ng8.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       <div class="card" style="width: 22rem;">
+  <img src="ng2.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       <div class="card" style="width: 22rem;">
+  <img src="ng10.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+
+       <div class="card" style="width: 22rem;">
+  <img src="shoe8.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+
+</div>
+</div>
+
+
+
+<div class="container mt-5" style="text-align: center;">
+    <h1 style="text-align: center;font-weight: bold;padding: 10px;color: blue;">UNISEX SHOES</h1>
+    <div class="row">
+
+        <div class="card" style="width: 22rem;">
+  <img src="puma3.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       <div class="card" style="width: 22rem;">
+  <img src="puma1.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       <div class="card" style="width: 22rem;">
+  <img src="puma2.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       <div class="card" style="width: 22rem;">
+  <img src="shoe7.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+       <div class="card" style="width: 22rem;">
+  <img src="shoe10.jpg" class="card-img-top" alt="..." style="height: 300px;">
+  <div class="card-body">
+    <h5 class="card-title" style="font-weight: bold;">RunMan Shoe</h5>
+    <p class="card-text">Feather-light design with advanced shock absorption, crafted for the unstoppable feet.</p>
+    <a href="#" class="btn btn-primary">Add To Cart</a>
+  </div>
+       </div>
+
+
+
+  </div>
+   </div>
+
+
+
+
+
+
+<hr style="color: white; margin-top: 6%;">
+<footer class="footer">
+    <div class="foot">
+        
+        <div>
+            <h4 style="font-weight: bold;color:  black;;">About RUNMAN</h4>
+            <p>Home</p>
+            <p>About Us</p>
+            <p>Contact</p>
+            <p>Privacy Policy</p>
+            <p>Canceling Policy</p>
+            <hr style="width: 200px;">
+            
+        </div>
+
+
+        <div>
+            
+            <h4 style="font-weight: bold;color: black;">Location📍</h4>
+            <p>East Maasi Street</p>
+            <p>Madurai</p>
+            <p>Tamil Nadu</p>
+            <p>625003</p><hr>
+            
+            
+        </div>
+            
+        <div>
+            <h4 style="font-weight: bold;color: black;">Branches</h4>
+            <p>Bangalore</p>
+            <p>Chennai</p>
+            <p>Coimbatore</p>
+            <p>Tricy</p>  
+        </div>
+
+        
+
+        <div>
+            <h4 style="font-weight: bold;color:  black;;">Follow Us</h4>
+            
+            <p><img src="instagram.png" style="width: 20px; height: 20px;background-color: white;">
+            <img src="facebook.png" style="width: 20px; height: 20px;">
+            <img src="whatsapp.png" style="width: 20px; height: 20px;">
+            <img src="twitter.png" style="width: 20px; height: 20px; background-color: white;"></p>
+        <hr>
+        <div class="login">
+            <h4 style="font-weight: bold; color: black;">Login:</h4>
+            <input type="text" name="text" placeholder="Your Email" style="height: 50px;" ><br>
+            <button type="button" class="btn btn-primary bg-warning" style="color: black;">Submit</button>
+        </div></div>
+</div>
+
+
+   
+</footer>
+
+
+<footer class="footer">
+    <div class="foot">
+        
+        <div>
+            
+            <h4 style="font-weight: bold;color:  black;;">Contact</h4>
+            <p>📞+91 9365448392</p>
+            <p>✉️ info@Runman.in</p>
+        </div>
+
+
+        <div>
+            <h4 style="font-weight: bold;color: black;">Shoe Brands</h4>
+            <p>Nike</p>
+            <p>Puma</p>
+            <p>Adidas</p>
+            <p>NewBalance</p>  
+        </div>
+
+        <div>
+            <h4 style="font-weight: bold;color: black;">Shoe By Use</h4>
+            <p>Running</p>
+            <p>Walking</p>
+            <p>Football</p>
+            <p>Sprint</p>
+            <p>Trendy</p> 
+            <p>Casuals</p>   
+        </div>
+        
+
+
+        
+            
+        
+        <div>
+            <h4 style="font-weight: bold;color:  black;;">Opening Hours</h4>
+            <br>
+            <h6>Monday_Saturday</h6>
+            <p>09:00 AM - 09.00 PM</p>
+            <h6>Sunday</h6>
+            <p>10:00 AM - 04.00 PM</p>
+            
+        </div>
+
+        
+</div>
+
+<div class="foot" style="background-color: rgb(47, 45, 45);color: white;">
+    <p>@2026 RUN MAN. All Rights Reserved. Designed by You.</p>
+ </div>
+   
+</footer>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>   
+</body>
+</html>
